@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+models/*.gguf
+*.gguf
+.DS_Store
+*.log
+
+# Android build artifacts
+mobile/build/
+mobile/app/build/
+mobile/.gradle/
+mobile/local.properties
