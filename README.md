@@ -89,6 +89,28 @@ Small models invent findings. The narrative is therefore constrained:
 The report exposes `narrative_source` (`local-llm`, `template`, `rules` or
 `disabled`) so you always know who wrote the summary.
 
+## Android app
+
+There is a standalone Android app in `mobile/`. It runs the same engine and
+scoring model **on the phone itself** — no laptop, no cloud, no API keys. Type a
+target and an instruction and it runs the probes and shows the scored report.
+
+A prebuilt debug APK is included at the repo root as **`Investier.apk`**:
+
+1. Copy it to your phone and tap it (or `adb install Investier.apk`).
+2. Allow installs from this source when Android asks — it is a debug-signed
+   build, so this prompt is expected.
+3. Open **Investier**, enter e.g. `https://example.com`, and tap **RUN DIAGNOSTIC**.
+
+Requires Android 7.0+ (API 24). To rebuild it yourself:
+
+```bash
+export ANDROID_HOME=/path/to/android-sdk
+./scripts/build_apk.sh
+```
+
+See `mobile/README.md` for details.
+
 ## Quick start
 
 ```bash
